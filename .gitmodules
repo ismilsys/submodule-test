@@ -1,0 +1,7 @@
+[submodule "openwrt"]
+	path = openwrt
+	url = https://github.com/ismilsys/openwrt.git
+[submodule "test"]
+	path = test
+	url = https://github.com/ismilsys/test.git
+	branch = develo
